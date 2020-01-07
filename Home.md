@@ -3,7 +3,7 @@
 * UI control is split across multiple JavaFX controllers
 * There is a single 'application' controller (org.installmation.controller.InstallmationController)
 * Controllers delegate implementation to Service classes as required
-* All interactions between controllers and services is via events
+* Key interactions between controllers and services is via events
 * A single instance of Google Guava's EventBus mediates all events
 * The user must create a new project before performing any work. This becomes the current project in the workspace.
 
