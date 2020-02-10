@@ -1,5 +1,5 @@
 ## Manual Release Creation Process
-A Very Basic Process that needs to be automated.
+A very basic process that needs to be automated.
 
 * merge to master
 * checkout master
