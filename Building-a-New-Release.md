@@ -6,4 +6,5 @@ A very basic process that needs to be automated.
 * gradlew clean build
 * gradlew prepareVersionNumber
 * gradlew libs
+* update README.md
 * update version and build in installmation project via GUI
