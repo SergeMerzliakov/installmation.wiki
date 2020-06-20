@@ -3,7 +3,7 @@ A very basic process that needs to be automated.
 
 * merge to master
 * checkout master
-* gradlew test
+* gradlew clean build
 * gradlew prepareVersionNumber
 * gradlew jar libs
 * update version and build in installmation project via GUI
