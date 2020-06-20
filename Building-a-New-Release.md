@@ -5,5 +5,5 @@ A very basic process that needs to be automated.
 * checkout master
 * gradlew clean build
 * gradlew prepareVersionNumber
-* gradlew jar libs
+* gradlew libs
 * update version and build in installmation project via GUI
