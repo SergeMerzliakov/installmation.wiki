@@ -4,15 +4,18 @@ A very basic process that needs to be automated.
 This process is not very good. Needs some MAJOR rework.
 
 ### OSX First
+* cd <repo>
 * merge to master
 * checkout master
 * gradlew clean build
 * gradlew prepareVersionNumber
 * gradlew libs
 * update README.md
+* commit changes
 * update version and build in installmation project via GUI
 
 ### Windows (process is flawed, needs to be fixed)
+* cd <repo> 
 * checkout master
 * manually change build number in <repo>/build.number to 1 LESS than as Mac version (HACK!!)
 * gradlew clean build
