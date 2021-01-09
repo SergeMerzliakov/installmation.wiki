@@ -1,24 +1,28 @@
 ## Manual Release Creation Process
 A very basic process that needs to be automated.
 
-This process is not very good. Needs some MAJOR rework.
+This process is not very good. Needs some MAJOR rework. 
 
-### OSX First
-* cd to repo directory
-* merge to master
-* checkout master
-* gradlew clean build (increments both version numbers)
-* gradlew libs
-* update README.md
-* commit changes (with version and build.number set to release values)
-* update version and build in installmation project via GUI
+It is mostly for the author's benefit, so things don't get stuffed up due to memory lapses...
 
-### Windows (process is flawed, needs to be fixed)
+### OSX (first)
+* cd to repo directory
+* merge dev to master
+* checkout master
+* manually update build number in build.number (yuck....but simplest and most reliable method for now)
+* gradlew syncBuildNumber (sync code version with build.number)
+* gradlew clean build (also build jar file with latest version)
+* gradlew libs (deps --> /deplibs)
+* update README.md with build number and notes
+* commit changes  (with version and build.number set to release values)
+* Start mac version installmation (previous version works fine)and load project, building .pkg installer
+
+### Windows
 * cd to repo directory
 * checkout master
-* manually change build number in <repo>/build.number to 1 LESS than as Mac version (HACK!!)
-* gradlew clean build (increments both version numbers)
-* gradlew lib
-* Add build number to installmation-0.1.null.jar
-* git revert all changes, as the correct build numbers and code are already tagged
+* gradlew clean build
+* gradlew libs (deps --> /deplibs)
+* Start windows version of installmation (previous version works fine)and load/create project, building .pkg installer
+
+
 
