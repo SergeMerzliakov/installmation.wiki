@@ -15,7 +15,7 @@ It is mostly for the author's benefit, so things don't get stuffed up due to mem
 * gradlew libs (deps --> /deplibs)
 * update README.md with build number and notes
 * commit changes  (with version and build.number set to release values)
-* Start mac version installmation (previous version works fine)and load project, building .pkg installer
+* Start mac version installmation (previous version works fine)and load project, building .msi installer
 
 ### Windows
 * cd to repo directory
