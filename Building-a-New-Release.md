@@ -19,7 +19,7 @@ This process is not very good. Needs some MAJOR rework.
 * checkout master
 * manually change build number in <repo>/build.number to 1 LESS than as Mac version (HACK!!)
 * gradlew clean build
-* gradlew prepareVersionNumber (sync up version in code with ant build.numnber version)
+* gradlew prepareVersionNumber (sync up version in code with ant build.number version)
 * gradlew libs jar
 * Add build number to installmation-0.1.null.jar
 * git revert all changes, as the correct build numbers and code are already tagged
