@@ -11,7 +11,7 @@ This process is not very good. Needs some MAJOR rework.
 * gradlew prepareVersionNumber
 * gradlew libs
 * update README.md
-* commit changes
+* commit changes (with version and build.number set to release values)
 * update version and build in installmation project via GUI
 
 ### Windows (process is flawed, needs to be fixed)
