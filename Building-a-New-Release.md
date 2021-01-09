@@ -4,7 +4,7 @@ A very basic process that needs to be automated.
 This process is not very good. Needs some MAJOR rework.
 
 ### OSX First
-* cd <repo>
+* cd to repo directory
 * merge to master
 * checkout master
 * gradlew clean build
@@ -15,7 +15,7 @@ This process is not very good. Needs some MAJOR rework.
 * update version and build in installmation project via GUI
 
 ### Windows (process is flawed, needs to be fixed)
-* cd <repo> 
+* cd to repo directory
 * checkout master
 * manually change build number in <repo>/build.number to 1 LESS than as Mac version (HACK!!)
 * gradlew clean build
