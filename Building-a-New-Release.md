@@ -7,8 +7,7 @@ This process is not very good. Needs some MAJOR rework.
 * cd to repo directory
 * merge to master
 * checkout master
-* gradlew clean build
-* gradlew prepareVersionNumber
+* gradlew clean build (increments both version numbers)
 * gradlew libs
 * update README.md
 * commit changes (with version and build.number set to release values)
@@ -18,9 +17,8 @@ This process is not very good. Needs some MAJOR rework.
 * cd to repo directory
 * checkout master
 * manually change build number in <repo>/build.number to 1 LESS than as Mac version (HACK!!)
-* gradlew clean build
-* gradlew prepareVersionNumber (sync up version in code with ant build.number version)
-* gradlew libs jar
+* gradlew clean build (increments both version numbers)
+* gradlew lib
 * Add build number to installmation-0.1.null.jar
 * git revert all changes, as the correct build numbers and code are already tagged
 
